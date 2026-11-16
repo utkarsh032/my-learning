@@ -1,0 +1,15 @@
+<section class="panel">
+  <h2 class="panel-header">Our first signal — set() and update()</h2>
+
+  <div class="panel-body">
+    <h3 class="course-title">{{ courseTitle }}</h3>
+
+    <p class="stat-label">Students enrolled</p>
+    <p class="stat-value">{{ studentsEnrolled() }}</p>
+
+    <div class="btn-row">
+      <button type="button" class="btn btn-primary" (click)="enrol()">Enrol one student</button>
+      <button type="button" class="btn btn-secondary" (click)="reset()">Reset to 0</button>
+    </div>
+  </div>
+</section>
