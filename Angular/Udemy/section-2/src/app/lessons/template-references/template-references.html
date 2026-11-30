@@ -1,0 +1,17 @@
+<!-- Lecture 17 -->
+<section class="panel">
+  <h2 class="panel-header">Template reference variables</h2>
+
+  <div class="panel-body">
+    <!-- #title gives the input a name, so the button can read its value -->
+    <div class="demo">
+      <input #title class="input title-input" placeholder="Enter text here..." />
+      <p class="stat-label">Saved</p>
+      <p class="result">{{ savedText() }}</p>
+    </div>
+
+    <div class="btn-row">
+      <button type="button" class="btn btn-primary" (click)="saveText(title.value)">Save</button>
+    </div>
+  </div>
+</section>
