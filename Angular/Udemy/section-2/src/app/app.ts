@@ -1,11 +1,13 @@
 import { Component } from '@angular/core';
 import { Interpolation } from './lessons/interpolation/interpolation';
 import { AttributeVsProperty } from './lessons/attribute-vs-property/attribute-vs-property';
+import { ClassBinding } from './lessons/class-binding/class-binding';
 
 @Component({
   imports: [
     Interpolation,
     AttributeVsProperty,
+    ClassBinding,
   ],
   selector: 'app-root',
   styleUrl: './app.css',
