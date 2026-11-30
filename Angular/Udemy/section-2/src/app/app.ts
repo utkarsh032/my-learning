@@ -5,6 +5,7 @@ import { ClassBinding } from './lessons/class-binding/class-binding';
 import { StyleBinding } from './lessons/style-binding/style-binding';
 import { EventBinding } from './lessons/event-binding/event-binding';
 import { TemplateReferences } from './lessons/template-references/template-references';
+import { LetSyntax } from './lessons/let-syntax/let-syntax';
 
 @Component({
   imports: [
@@ -14,6 +15,7 @@ import { TemplateReferences } from './lessons/template-references/template-refer
     StyleBinding,
     EventBinding,
     TemplateReferences,
+    LetSyntax,
   ],
   selector: 'app-root',
   styleUrl: './app.css',

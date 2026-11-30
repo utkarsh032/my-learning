@@ -1,0 +1,18 @@
+<!-- Lecture 18 -->
+<!-- @let makes a template variable. It updates by itself when count() changes -->
+@let doubled = count() * 2;
+
+<section class="panel">
+  <h2 class="panel-header">The &#64;let declaration</h2>
+
+  <div class="panel-body">
+    <div class="demo">
+      <p class="stat-label">{{ count() }} × 2</p>
+      <p class="stat-value">{{ doubled }}</p>
+    </div>
+
+    <div class="btn-row">
+      <button type="button" class="btn btn-primary" (click)="increment()">Increment</button>
+    </div>
+  </div>
+</section>
