@@ -1,0 +1,10 @@
+<div class="btn-row">
+  <input
+    #messageInput
+    class="input"
+    type="text"
+    aria-label="Message"
+    placeholder="Enter a message"
+  />
+  <button type="button" class="btn btn-primary" (click)="send(messageInput.value)">Apply</button>
+</div>
