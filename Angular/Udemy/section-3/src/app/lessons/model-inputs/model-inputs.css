@@ -1,0 +1,11 @@
+/* Big white number */
+.count {
+  font-size: 44px;
+  font-weight: 800;
+}
+
+/* The child box fills the parent box */
+app-child-model-input {
+  align-self: stretch;
+  margin-top: 10px;
+}
