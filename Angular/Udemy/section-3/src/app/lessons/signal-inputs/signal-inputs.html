@@ -1,0 +1,58 @@
+<!-- Lecture 20 -->
+<section class="panel">
+  <h2 class="panel-header">Signal inputs with input()</h2>
+
+  <div class="panel-body demo-list">
+    <div class="demo">
+      <p class="demo-label">input()</p>
+      <app-greeting [name]="name()" />
+
+      <div class="btn-row">
+        <input
+          #nameBox
+          class="input"
+          aria-label="Your name"
+          placeholder="Enter your name"
+          [value]="name()"
+        />
+        <button type="button" class="btn btn-primary" (click)="applyBtn(nameBox.value)">
+          Apply
+        </button>
+      </div>
+    </div>
+
+    <div class="demo">
+      <p class="demo-label">Boolean transform</p>
+      <app-on-status [on]="on()" />
+
+      <div class="btn-row">
+        <select #onSelect class="input" aria-label="Status">
+          <option value="true">On</option>
+          <option value="false">Off</option>
+        </select>
+        <button type="button" class="btn btn-primary" (click)="applyOn(onSelect.value)">
+          Apply
+        </button>
+      </div>
+    </div>
+
+    <div class="demo">
+      <p class="demo-label">Number transform</p>
+      <app-double-number [num]="num()" />
+
+      <div class="btn-row">
+        <input
+          #numBox
+          class="input"
+          type="number"
+          aria-label="Number to double"
+          placeholder="Enter a number"
+          [value]="num()"
+        />
+        <button type="button" class="btn btn-primary" (click)="applyNum(numBox.value)">
+          Apply
+        </button>
+      </div>
+    </div>
+  </div>
+</section>

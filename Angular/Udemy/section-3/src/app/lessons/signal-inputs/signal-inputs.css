@@ -1,0 +1,4 @@
+/* The demo box already adds space between its items */
+.btn-row {
+  margin-top: 0;
+}
