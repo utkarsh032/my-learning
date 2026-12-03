@@ -1,0 +1,12 @@
+<!-- Lecture 22 -->
+<section class="panel">
+  <h2 class="panel-header">Component outputs with output()</h2>
+
+  <div class="panel-body demo-list">
+    <div class="demo">
+      <p class="demo-label">output()</p>
+      <p class="result">Message: {{ message() }}</p>
+      <app-message-form (sent)="message.set($event)" />
+    </div>
+  </div>
+</section>

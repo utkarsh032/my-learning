@@ -1,0 +1,62 @@
+<!-- Lectures 14, 15, 16 -->
+<section class="panel">
+  <h2 class="panel-header">Event binding and the $event object</h2>
+
+  <div class="panel-body demo-list">
+    <div class="demo">
+      <p class="demo-label">(click)</p>
+      <button type="button" class="btn btn-primary" (click)="clickme()">Click me</button>
+      <p class="result">Clicks: {{ count() }}</p>
+    </div>
+
+    <div class="demo">
+      <p class="demo-label">(mouseenter) and (mouseleave)</p>
+      <div class="hover-box" (mouseenter)="onMouseEnter()" (mouseleave)="onMouseLeave()">
+        Hover me
+      </div>
+      <p class="result">{{ hoverState() }}</p>
+    </div>
+
+    <div class="demo">
+      <p class="demo-label">(change)</p>
+      <select class="input wide" (change)="onLevelChange($event)">
+        <option>Beginner</option>
+        <option>Intermediate</option>
+        <option>Advanced</option>
+      </select>
+      <p class="result">{{ selectedOption() }}</p>
+    </div>
+
+    <div class="demo">
+      <p class="demo-label">(keyup) and $event</p>
+      <input class="input wide" placeholder="Press any key" (keyup)="onKeyUp($event)" />
+      <p class="result">{{ lastKey() }}</p>
+    </div>
+
+    <div class="demo">
+      <p class="demo-label">(keyup.enter)</p>
+      <input class="input wide" placeholder="Type, then Enter" (keyup.enter)="onEnter($event)" />
+      <p class="result">{{ submitted() }}</p>
+    </div>
+
+    <div class="demo">
+      <p class="demo-label">(keyup.shift.enter)</p>
+      <input
+        class="input wide"
+        placeholder="Type, then Shift + Enter"
+        (keyup.shift.enter)="onShiftEnter($event)"
+      />
+      <p class="result">{{ shiftSubmitted() }}</p>
+    </div>
+
+    <div class="demo" (window:resize)="onResize()">
+      <p class="demo-label">(window:resize)</p>
+      <p class="result">Width: {{ width() }}px</p>
+    </div>
+
+    <div class="demo" (document:click)="onPageClick()">
+      <p class="demo-label">(document:click)</p>
+      <p class="result">Page clicks: {{ pageClicks() }}</p>
+    </div>
+  </div>
+</section>

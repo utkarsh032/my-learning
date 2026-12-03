@@ -1,0 +1,15 @@
+.hover-box {
+  width: 250px;
+  max-width: 100%;
+  padding: 12px;
+  text-align: center;
+  color: var(--text-muted);
+  background: #121216;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  transition: border-color 0.15s;
+}
+
+.hover-box:hover {
+  border-color: var(--purple);
+}

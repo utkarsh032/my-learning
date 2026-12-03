@@ -1,0 +1,35 @@
+<!-- Lecture 27 -->
+<section class="panel">
+  <h2 class="panel-header">switch, case and default</h2>
+
+  <div class="panel-body demo-list">
+    <div class="demo">
+      @switch (status()) {
+        @case ('loading') {
+          <p class="result">Loading...</p>
+        }
+        @case ('success') {
+          <p class="result">Done</p>
+        }
+        @case ('error') {
+          <p class="result">Something went wrong</p>
+        }
+        @default {
+          <p class="result">Waiting</p>
+        }
+      }
+    </div>
+
+    <select
+      #statusSelect
+      class="input wide"
+      aria-label="Status"
+      (change)="status.set(statusSelect.value)"
+    >
+      <option>idle</option>
+      <option>loading</option>
+      <option>success</option>
+      <option>error</option>
+    </select>
+  </div>
+</section>

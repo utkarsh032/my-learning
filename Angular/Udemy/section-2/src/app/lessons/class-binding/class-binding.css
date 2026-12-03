@@ -1,0 +1,13 @@
+.title {
+  width: fit-content;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Added / removed by [class.highlighted] */
+.highlighted {
+  background: var(--brand-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}

@@ -1,0 +1,43 @@
+<!-- Lecture 26 -->
+<section class="panel">
+  <h2 class="panel-header">if, else if, else and as</h2>
+
+  <div class="panel-body demo-list">
+    <div class="demo">
+      <p class="demo-label">plain if</p>
+      @if (showLogo()) {
+        <img src="angular-logo.svg" alt="Angular logo" width="84" height="89" />
+      }
+      <button type="button" class="btn btn-primary" (click)="toggleLogo()">Toggle</button>
+    </div>
+
+    <div class="demo">
+      <p class="demo-label">if, else if and else</p>
+      <p class="muted">Count: {{ count() }}</p>
+      @if (count() === 0) {
+        <p class="featured">Zero</p>
+      } @else if (count() < 5) {
+        <p class="featured">Less than 5</p>
+      } @else {
+        <p class="featured">5 or more</p>
+      }
+      <div class="btn-row">
+        <button type="button" class="btn btn-primary" (click)="increment()">Increment</button>
+        <button type="button" class="btn btn-secondary" (click)="reset()">Reset</button>
+      </div>
+    </div>
+
+    <div class="demo">
+      <p class="demo-label">as</p>
+      @if (value(); as counter) {
+        <p class="featured">{{ counter }}</p>
+      } @else {
+        <p class="featured">Zero</p>
+      }
+      <div class="btn-row">
+        <button type="button" class="btn btn-primary" (click)="incrementValue()">Increment</button>
+        <button type="button" class="btn btn-secondary" (click)="resetValue()">Reset</button>
+      </div>
+    </div>
+  </div>
+</section>

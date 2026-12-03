@@ -1,0 +1,9 @@
+.title-input {
+  width: 100%;
+}
+
+.title-input:focus {
+  border-color: var(--pink);
+  outline: 2px solid var(--purple);
+  outline-offset: 1px;
+}

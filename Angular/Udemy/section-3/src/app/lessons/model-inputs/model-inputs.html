@@ -1,0 +1,13 @@
+<!-- Lecture 23 -->
+<section class="panel">
+  <h2 class="panel-header">Two-way binding with model()</h2>
+
+  <div class="panel-body demo-list">
+    <div class="demo">
+      <p class="demo-label">Parent</p>
+      <p class="count">{{ count() }}</p>
+      <button type="button" class="btn btn-primary" (click)="addTen()">Add 10</button>
+      <app-child-model-input [(count)]="count" />
+    </div>
+  </div>
+</section>

@@ -1,0 +1,23 @@
+<!-- Lecture 19 -->
+<section class="panel">
+  <h2 class="panel-header">Safe navigation, non-null assertion and nullish coalescing</h2>
+
+  <div class="panel-body demo-list">
+    <div class="demo">
+      <p class="demo-label">Safe navigation ?.</p>
+      <p class="result">{{ title_1()?.text }}</p>
+      <button type="button" class="btn btn-primary" (click)="toggleNull()">Toggle null</button>
+    </div>
+
+    <div class="demo">
+      <p class="demo-label">Nullish coalescing ??</p>
+      <p class="result">{{ title_2 ?? 'Anonymous' }}</p>
+      <button type="button" class="btn btn-primary" (click)="toggleNullish()">Toggle null</button>
+    </div>
+
+    <div class="demo">
+      <p class="demo-label">Non-null assertion !</p>
+      <p class="result">{{ title_3()!.text }}</p>
+    </div>
+  </div>
+</section>

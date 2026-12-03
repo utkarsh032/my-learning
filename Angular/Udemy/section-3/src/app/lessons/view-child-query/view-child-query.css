@@ -1,0 +1,10 @@
+/* The text box fills the demo box */
+.input {
+  width: 100%;
+}
+
+/* Big white number */
+.count {
+  font-size: 44px;
+  font-weight: 800;
+}

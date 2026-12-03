@@ -1,0 +1,22 @@
+<!-- Lecture 24 -->
+<section class="panel">
+  <h2 class="panel-header">Template queries with viewChild() and viewChildren()</h2>
+
+  <div class="panel-body demo-list">
+    <div class="demo">
+      <p class="demo-label">viewChild()</p>
+      <input #input class="input" aria-label="Text to copy" value="Hello" />
+      <app-hello />
+      <button type="button" class="btn btn-primary" (click)="query()">Query</button>
+    </div>
+
+    <div class="demo">
+      <p class="demo-label">viewChildren()</p>
+      <p class="count">{{ count() }}</p>
+      <small #child class="muted">Child 1</small>
+      <small #child class="muted">Child 2</small>
+      <small #child class="muted">Child 3</small>
+      <button type="button" class="btn btn-primary" (click)="readChildren()">Read children</button>
+    </div>
+  </div>
+</section>
