@@ -1,0 +1,14 @@
+/* Box around the rows */
+.list {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.list-item {
+  padding: 10px 16px;
+}
+
+/* Line between rows */
+.list-item + .list-item {
+  border-top: 1px solid var(--border);
+}

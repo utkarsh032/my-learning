@@ -1,0 +1,21 @@
+<!-- Lecture 28 -->
+<section class="panel">
+  <h2 class="panel-header">for, track and empty</h2>
+
+  <div class="panel-body">
+    <div class="demo">
+      <div class="list">
+        @for (item of items(); track item.id) {
+          <div class="list-item">{{ $index }}: {{ item.label }}</div>
+        } @empty {
+          <div class="list-item muted">No items</div>
+        }
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <button type="button" class="btn btn-primary" (click)="add()">Add</button>
+      <button type="button" class="btn btn-secondary" (click)="remove()">Remove</button>
+    </div>
+  </div>
+</section>
