@@ -1,0 +1,10 @@
+/* Big white text */
+.featured {
+  font-size: 44px;
+  font-weight: 800;
+}
+
+/* The demo box already adds space between its items */
+.btn-row {
+  margin-top: 0;
+}
