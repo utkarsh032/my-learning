@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
 import { IfElse } from './lessons/if-else/if-else';
+import { SwitchCase } from './lessons/switch-case/switch-case';
 
 @Component({
-  imports: [IfElse],
+  imports: [IfElse, SwitchCase],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
