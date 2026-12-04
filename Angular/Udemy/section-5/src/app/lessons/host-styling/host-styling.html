@@ -1,0 +1,22 @@
+<!-- Lecture 30 -->
+<section class="panel">
+  <h2 class="panel-header">:host, :host-context and ::ng-deep</h2>
+
+  <div class="panel-body demo-list">
+    <div class="demo">
+      <p class="demo-label">:host</p>
+      <app-host-box />
+    </div>
+
+    <div class="demo" [class.light]="light()">
+      <p class="demo-label">:host-context(.light)</p>
+      <app-themed-badge />
+      <button type="button" class="btn btn-primary" (click)="toggleTheme()">Toggle theme</button>
+    </div>
+
+    <div class="demo">
+      <p class="demo-label">::ng-deep</p>
+      <app-inner-text />
+    </div>
+  </div>
+</section>

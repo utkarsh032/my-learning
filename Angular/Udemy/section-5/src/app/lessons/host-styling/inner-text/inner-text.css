@@ -1,0 +1,5 @@
+/* The color comes from the parent through ::ng-deep */
+.inner {
+  font-size: 20px;
+  font-weight: 600;
+}

@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
 import { ComponentStyling } from './lessons/component-styling/component-styling';
+import { HostStyling } from './lessons/host-styling/host-styling';
 
 @Component({
-  imports: [ComponentStyling],
+  imports: [ComponentStyling, HostStyling],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',

@@ -1,0 +1,6 @@
+/* :host — styles the tag of this component, <app-host-box> */
+:host {
+  display: block;
+  font-size: 20px;
+  font-weight: 600;
+}
