@@ -1,0 +1,18 @@
+/* Set in this component · gets the prefix like every component variable */
+:host {
+  --accent: #22c55e;
+}
+
+.accent {
+  color: var(--accent);
+}
+
+/* --global-- = no prefix, so it reads --pink from styles.css */
+.brand {
+  color: var(--global--pink);
+}
+
+/* Gets the prefix, and nobody sets that name, so this color is not applied */
+.missing {
+  color: var(--pink);
+}

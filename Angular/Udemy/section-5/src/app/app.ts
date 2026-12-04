@@ -2,9 +2,10 @@ import { Component } from '@angular/core';
 import { ComponentStyling } from './lessons/component-styling/component-styling';
 import { HostStyling } from './lessons/host-styling/host-styling';
 import { GlobalStyles } from './lessons/global-styles/global-styles';
+import { CssVariables } from './lessons/css-variables/css-variables';
 
 @Component({
-  imports: [ComponentStyling, HostStyling, GlobalStyles],
+  imports: [ComponentStyling, HostStyling, GlobalStyles, CssVariables],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',

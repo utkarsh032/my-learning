@@ -1,0 +1,24 @@
+<!-- Lecture 34 -->
+<section class="panel">
+  <h2 class="panel-header">CSS variable namespacing</h2>
+
+  <div class="panel-body demo-list">
+    <div class="demo">
+      <p class="demo-label">Component variable: var(--accent)</p>
+      <p class="result accent">Namespaced</p>
+      <p class="muted">In the page it is called {{ accentName }}</p>
+    </div>
+
+    <div class="demo">
+      <p class="demo-label">Global variable: var(--global--pink)</p>
+      <p class="result brand">Global</p>
+      <p class="muted">--global-- skips the prefix and reads --pink from styles.css</p>
+    </div>
+
+    <div class="demo">
+      <p class="demo-label">Without --global--: var(--pink)</p>
+      <p class="result missing">Not found</p>
+      <p class="muted">It becomes {{ pinkName }}, which styles.css never sets</p>
+    </div>
+  </div>
+</section>

@@ -9,7 +9,7 @@
   background: rgb(17 17 20 / 0.92);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid transparent;
-  border-image: var(--brand-gradient) 1;
+  border-image: var(--global--brand-gradient) 1;
 }
 
 .course-name {
@@ -21,8 +21,8 @@
   margin-left: auto;
   padding: 2px 10px;
   font-size: 12px;
-  color: var(--text-muted);
-  border: 1px solid var(--border);
+  color: var(--global--text-muted);
+  border: 1px solid var(--global--border);
   border-radius: 999px;
 }
 
@@ -36,7 +36,7 @@
 .section-badge {
   padding: 8px 18px;
   border-radius: 8px;
-  background: var(--brand-gradient);
+  background: var(--global--brand-gradient);
   color: #fff;
   font-size: 18px;
   font-weight: 700;
