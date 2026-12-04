@@ -1,0 +1,4 @@
+/* ::ng-deep — reaches into the child template and colors its .inner */
+:host ::ng-deep .inner {
+  color: #e11d48;
+}

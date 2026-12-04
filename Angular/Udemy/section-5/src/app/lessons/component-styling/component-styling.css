@@ -1,0 +1,4 @@
+/* Only the <p> in this template turns green · the <p> in the child is not changed */
+p {
+  color: #22c55e;
+}

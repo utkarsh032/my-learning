@@ -1,0 +1,18 @@
+<header class="header">
+  <img class="logo" src="angular-logo.svg" alt="" width="22" height="22" />
+  <span class="course-name">{{ courseName }}</span>
+  <span class="section-tag">{{ section }}</span>
+</header>
+
+<!-- One component per lecture. Add new lessons here, in order. -->
+<main class="lessons">
+  <div class="section-heading">
+    <span class="section-badge">{{ section }}</span>
+    <h1 class="section-title">{{ sectionTitle }}</h1>
+  </div>
+
+  <app-component-styling />        <!-- 29 -->
+  <app-host-styling />             <!-- 30 -->
+  <app-global-styles />            <!-- 33 -->
+  <app-css-variables />            <!-- 34 -->
+</main>
