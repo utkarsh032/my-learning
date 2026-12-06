@@ -1,0 +1,20 @@
+<!-- Lecture 42 -->
+<section class="panel">
+  <h2 class="panel-header">Effect cleanup</h2>
+
+  <div class="panel-body">
+    <div class="card derived">
+      <p class="label">seconds</p>
+      <p class="stat-value">{{ seconds() }}</p>
+    </div>
+
+    <div class="btn-row">
+      <button type="button" class="btn btn-primary" [disabled]="running()" (click)="start()">
+        Start
+      </button>
+      <button type="button" class="btn btn-secondary" [disabled]="!running()" (click)="stop()">
+        Stop
+      </button>
+    </div>
+  </div>
+</section>

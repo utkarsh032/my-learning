@@ -6,6 +6,7 @@ import { Effects } from './lessons/effects/effects';
 import { EffectUsage } from './lessons/effect-usage/effect-usage';
 import { SignalDependencies } from './lessons/signal-dependencies/signal-dependencies';
 import { UntrackedApi } from './lessons/untracked-api/untracked-api';
+import { EffectCleanup } from './lessons/effect-cleanup/effect-cleanup';
 
 @Component({
   imports: [
@@ -16,6 +17,7 @@ import { UntrackedApi } from './lessons/untracked-api/untracked-api';
     EffectUsage,
     SignalDependencies,
     UntrackedApi,
+    EffectCleanup,
   ],
   selector: 'app-root',
   styleUrl: './app.css',
