@@ -1,0 +1,28 @@
+<!-- Lecture 36 -->
+<section class="panel">
+  <h2 class="panel-header">computed()</h2>
+
+  <div class="panel-body">
+    <div class="cards">
+      <div class="card">
+        <p class="label">a</p>
+        <p class="number">{{ a() }}</p>
+      </div>
+
+      <div class="card">
+        <p class="label">b</p>
+        <p class="number">{{ b() }}</p>
+      </div>
+
+      <div class="card derived">
+        <p class="label">sum</p>
+        <p class="stat-value">{{ sum() }}</p>
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <button type="button" class="btn btn-primary" (click)="incrementA()">Increment a</button>
+      <button type="button" class="btn btn-secondary" (click)="incrementB()">Increment b</button>
+    </div>
+  </div>
+</section>

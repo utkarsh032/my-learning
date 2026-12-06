@@ -1,9 +1,11 @@
 import { Component } from '@angular/core';
 import { ArrayObjectSignals } from './lessons/array-object-signals/array-object-signals';
+import { ComputedSignals } from './lessons/computed-signals/computed-signals';
 
 @Component({
   imports: [
     ArrayObjectSignals,
+    ComputedSignals,
   ],
   selector: 'app-root',
   styleUrl: './app.css',
