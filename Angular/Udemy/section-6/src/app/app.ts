@@ -2,12 +2,14 @@ import { Component } from '@angular/core';
 import { ArrayObjectSignals } from './lessons/array-object-signals/array-object-signals';
 import { ComputedSignals } from './lessons/computed-signals/computed-signals';
 import { LinkedSignal } from './lessons/linked-signal/linked-signal';
+import { Effects } from './lessons/effects/effects';
 
 @Component({
   imports: [
     ArrayObjectSignals,
     ComputedSignals,
     LinkedSignal,
+    Effects,
   ],
   selector: 'app-root',
   styleUrl: './app.css',
