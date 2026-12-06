@@ -5,6 +5,7 @@ import { LinkedSignal } from './lessons/linked-signal/linked-signal';
 import { Effects } from './lessons/effects/effects';
 import { EffectUsage } from './lessons/effect-usage/effect-usage';
 import { SignalDependencies } from './lessons/signal-dependencies/signal-dependencies';
+import { UntrackedApi } from './lessons/untracked-api/untracked-api';
 
 @Component({
   imports: [
@@ -14,6 +15,7 @@ import { SignalDependencies } from './lessons/signal-dependencies/signal-depende
     Effects,
     EffectUsage,
     SignalDependencies,
+    UntrackedApi,
   ],
   selector: 'app-root',
   styleUrl: './app.css',
