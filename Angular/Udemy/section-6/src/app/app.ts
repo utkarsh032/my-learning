@@ -3,6 +3,7 @@ import { ArrayObjectSignals } from './lessons/array-object-signals/array-object-
 import { ComputedSignals } from './lessons/computed-signals/computed-signals';
 import { LinkedSignal } from './lessons/linked-signal/linked-signal';
 import { Effects } from './lessons/effects/effects';
+import { EffectUsage } from './lessons/effect-usage/effect-usage';
 
 @Component({
   imports: [
@@ -10,6 +11,7 @@ import { Effects } from './lessons/effects/effects';
     ComputedSignals,
     LinkedSignal,
     Effects,
+    EffectUsage,
   ],
   selector: 'app-root',
   styleUrl: './app.css',
