@@ -1,0 +1,26 @@
+<!-- Lecture 37 -->
+<section class="panel">
+  <h2 class="panel-header">linkedSignal()</h2>
+
+  <div class="panel-body">
+    <div class="demo">
+      <label class="label" for="title">title</label>
+      <input
+        #titleBox
+        id="title"
+        class="input"
+        [value]="title()"
+        (input)="setTitle(titleBox.value)"
+      />
+
+      <label class="label" for="slug">slug</label>
+      <input
+        #slugBox
+        id="slug"
+        class="input"
+        [value]="slug()"
+        (input)="setSlug(slugBox.value)"
+      />
+    </div>
+  </div>
+</section>

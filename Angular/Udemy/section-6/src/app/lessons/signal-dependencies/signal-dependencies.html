@@ -1,0 +1,23 @@
+<!-- Lecture 40 -->
+<section class="panel">
+  <h2 class="panel-header">How dependencies are tracked</h2>
+
+  <div class="panel-body">
+    <div class="cards">
+      <div class="card">
+        <p class="label">count</p>
+        <p class="number">{{ count() }}</p>
+      </div>
+
+      <div class="card derived">
+        <p class="label">value</p>
+        <p class="stat-value">{{ value() }}</p>
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <button type="button" class="btn btn-primary" (click)="increment()">Increment</button>
+      <button type="button" class="btn btn-secondary" (click)="toggle()">Toggle</button>
+    </div>
+  </div>
+</section>

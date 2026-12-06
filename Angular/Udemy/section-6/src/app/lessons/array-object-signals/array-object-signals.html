@@ -1,0 +1,22 @@
+<!-- Lecture 35 -->
+<section class="panel">
+  <h2 class="panel-header">Array and object signals</h2>
+
+  <div class="panel-body demo-list">
+    <div class="demo">
+      <p class="demo-label">Array</p>
+      <small class="muted">length</small>
+      <p class="result">Item counter parent: {{ items().length }}</p>
+      <app-array-counter [items]="items()" />
+      <button type="button" class="btn btn-primary" (click)="add()">Add</button>
+    </div>
+
+    <div class="demo">
+      <p class="demo-label">Object</p>
+      <small class="muted">count</small>
+      <p class="result">Item counter parent: {{ counter().count }}</p>
+      <app-object-counter [counter]="counter()" />
+      <button type="button" class="btn btn-primary" (click)="increment()">Increment</button>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,22 @@
+<header class="header">
+  <img class="logo" src="angular-logo.svg" alt="" width="22" height="22" />
+  <span class="course-name">{{ courseName }}</span>
+  <span class="section-tag">{{ section }}</span>
+</header>
+
+<!-- One component per lecture. Add new lessons here, in order. -->
+<main class="lessons">
+  <div class="section-heading">
+    <span class="section-badge">{{ section }}</span>
+    <h1 class="section-title">{{ sectionTitle }}</h1>
+  </div>
+
+  <app-array-object-signals />     <!-- 35 -->
+  <app-computed-signals />         <!-- 36 -->
+  <app-linked-signal />            <!-- 37 -->
+  <app-effects />                  <!-- 38 -->
+  <app-effect-usage />             <!-- 39 -->
+  <app-signal-dependencies />      <!-- 40 -->
+  <app-untracked-api />            <!-- 41 -->
+  <app-effect-cleanup />           <!-- 42 -->
+</main>

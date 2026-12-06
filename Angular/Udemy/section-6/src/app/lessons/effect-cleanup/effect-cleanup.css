@@ -1,0 +1,16 @@
+.card {
+  padding: 14px 16px;
+  background: #0f0f12;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+/* The purple line on the left */
+.card.derived {
+  border-left: 2px solid var(--purple);
+}
+
+.label {
+  font-size: 12px;
+  color: var(--text-muted);
+}

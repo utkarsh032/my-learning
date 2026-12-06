@@ -1,0 +1,17 @@
+/* Small gray label above each box */
+.label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* The boxes fill the demo box */
+.input {
+  width: 100%;
+}
+
+/* Space between the title box and the slug label */
+.input + .label {
+  margin-top: 12px;
+}
