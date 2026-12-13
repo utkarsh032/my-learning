@@ -1,11 +1,13 @@
 import { Component } from '@angular/core';
 import { ResourceApi } from './lessons/resource-api/resource-api';
 import { HttpSignals } from './lessons/http-signals/http-signals';
+import { DebouncedApi } from './lessons/debounced-api/debounced-api';
 
 @Component({
   imports: [
     ResourceApi,
     HttpSignals,
+    DebouncedApi,
   ],
   selector: 'app-root',
   styleUrl: './app.css',
