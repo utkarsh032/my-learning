@@ -1,0 +1,41 @@
+/* Two cards side by side */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.card {
+  padding: 14px 16px;
+  background: #0f0f12;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+/* The resource card gets the purple line on the left */
+.card.derived {
+  border-left: 2px solid var(--purple);
+}
+
+.label {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* Big white number */
+.number {
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+/* Course title, loading text or error text */
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.error {
+  color: #f87171;
+}

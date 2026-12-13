@@ -1,9 +1,11 @@
 import { Component } from '@angular/core';
 import { ResourceApi } from './lessons/resource-api/resource-api';
+import { HttpSignals } from './lessons/http-signals/http-signals';
 
 @Component({
   imports: [
     ResourceApi,
+    HttpSignals,
   ],
   selector: 'app-root',
   styleUrl: './app.css',
