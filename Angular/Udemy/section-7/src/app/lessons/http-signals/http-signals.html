@@ -1,0 +1,30 @@
+<!-- Lecture 45 -->
+<section class="panel">
+  <h2 class="panel-header">httpResource()</h2>
+
+  <div class="panel-body">
+    <div class="cards">
+      <div class="card">
+        <p class="label">id</p>
+        <p class="number">{{ id() }}</p>
+      </div>
+
+      <div class="card derived">
+        <!-- status(): loading, resolved, reloading or error -->
+        <p class="label">{{ course.status() }}</p>
+        @if (course.isLoading()) {
+          <p class="title muted">Loading...</p>
+        } @else if (course.error(); as err) {
+          <p class="title error">{{ err.message }}</p>
+        } @else if (course.hasValue()) {
+          <p class="title">{{ course.value().title }}</p>
+        }
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <button type="button" class="btn btn-primary" (click)="next()">Next</button>
+      <button type="button" class="btn btn-secondary" (click)="reload()">Reload</button>
+    </div>
+  </div>
+</section>

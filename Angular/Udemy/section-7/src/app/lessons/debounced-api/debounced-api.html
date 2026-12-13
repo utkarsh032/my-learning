@@ -1,0 +1,44 @@
+<!-- Lecture 46 -->
+<section class="panel">
+  <h2 class="panel-header">debounced()</h2>
+
+  <div class="panel-body">
+    <div class="cards">
+      <!-- The signal: changes on every key press -->
+      <div class="card">
+        <p class="label">query</p>
+        <p class="title">{{ query() }}</p>
+      </div>
+
+      <!-- The debounced resource: catches up 500 ms after typing stops -->
+      <div class="card">
+        <p class="label">{{ debouncedQuery.status() }}</p>
+        <p class="title">{{ debouncedQuery.value() }}</p>
+      </div>
+
+      <!-- The httpResource: one request per debounced value -->
+      <div class="card derived">
+        <p class="label">{{ courses.status() }}</p>
+        @if (courses.isLoading()) {
+          <p class="title muted">Loading...</p>
+        } @else if (courses.error(); as err) {
+          <p class="title error">{{ err.message }}</p>
+        } @else {
+          @for (course of results(); track course.id) {
+            <p class="title">{{ course.title }}</p>
+          } @empty {
+            <p class="title muted">No courses found</p>
+          }
+        }
+      </div>
+    </div>
+
+    <input
+      #search
+      class="input search"
+      placeholder="Search courses"
+      [value]="query()"
+      (input)="setQuery(search.value)"
+    />
+  </div>
+</section>
