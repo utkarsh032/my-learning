@@ -1,0 +1,24 @@
+<!-- Lecture 50 -->
+<section class="panel">
+  <h2 class="panel-header">Http interceptors</h2>
+
+  <div class="panel-body">
+    <!-- The Authorization header the server received -->
+    <div class="demo auth-box">
+      <p class="label">Authorization</p>
+      <p class="value">{{ authorization() }}</p>
+      @if (error()) {
+        <p class="error">{{ error() }}</p>
+      }
+    </div>
+
+    <div class="btn-row">
+      <button type="button" class="btn btn-primary" (click)="request()">Request</button>
+      <button type="button" class="btn btn-secondary" (click)="request(true)">
+        Request with SKIP_AUTH
+      </button>
+      <button type="button" class="btn btn-secondary" (click)="auth.login()">Log in</button>
+      <button type="button" class="btn btn-secondary" (click)="auth.logout()">Log out</button>
+    </div>
+  </div>
+</section>

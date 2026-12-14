@@ -1,0 +1,40 @@
+<!-- Lecture 49 -->
+<section class="panel">
+  <h2 class="panel-header">File upload with the HttpClient</h2>
+
+  <div class="panel-body">
+    <div class="cards">
+      <div class="card derived">
+        <p class="label">progress</p>
+        <p class="stat-value">{{ progress() }}%</p>
+      </div>
+
+      <div class="card">
+        <p class="label">url</p>
+        @if (url()) {
+          <a class="value" [href]="url()" target="_blank">{{ url() }}</a>
+        }
+      </div>
+
+      <div class="card full">
+        <p class="label">error</p>
+        <p class="value error">{{ error() }}</p>
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <input #fileInput class="input file" type="file" />
+      <button
+        type="button"
+        class="btn btn-primary"
+        [disabled]="uploading()"
+        (click)="start(fileInput.files)"
+      >
+        Upload
+      </button>
+      <button type="button" class="btn btn-secondary" [disabled]="!uploading()" (click)="cancel()">
+        Cancel
+      </button>
+    </div>
+  </div>
+</section>
