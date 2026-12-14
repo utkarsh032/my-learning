@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
 import { HttpClientBasics } from './lessons/http-client-basics/http-client-basics';
+import { FileUpload } from './lessons/file-upload/file-upload';
 
 @Component({
-  imports: [HttpClientBasics],
+  imports: [HttpClientBasics, FileUpload],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
