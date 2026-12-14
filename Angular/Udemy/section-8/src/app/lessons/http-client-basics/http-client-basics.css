@@ -1,0 +1,11 @@
+.course-title {
+  padding: 18px 22px;
+  margin-bottom: 8px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.error {
+  margin-top: 12px;
+  color: var(--pink);
+}
