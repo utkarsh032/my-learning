@@ -92,6 +92,11 @@ const server = createServer(async (req, res) => {
 
   const { pathname } = new URL(req.url, `http://localhost:${PORT}`);
 
+  // GET /api/echo -> sends back the Authorization header this request arrived with
+  if (pathname === '/api/echo') {
+    return send(res, 200, { authorization: req.headers.authorization ?? null });
+  }
+
   const upload =pathname.match(/^\/api\/uploads(?:\/(.+))?$/);
   if (upload) {
     return handleUploads(req, res, upload[1]);

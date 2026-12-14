@@ -1,0 +1,21 @@
+.auth-box {
+  min-height: 110px;
+  padding: 18px 22px;
+}
+
+.label {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.value {
+  margin-top: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  word-break: break-all;
+}
+
+.error {
+  margin-top: 8px;
+  color: #f87171;
+}
