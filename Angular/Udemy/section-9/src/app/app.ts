@@ -1,9 +1,11 @@
 import { Component } from '@angular/core';
 import { StatelessServices } from './lessons/stateless-services/stateless-services';
+import { StatefulServices } from './lessons/stateful-services/stateful-services';
 
 @Component({
   imports: [
     StatelessServices,
+    StatefulServices,
   ],
   selector: 'app-root',
   styleUrl: './app.css',
