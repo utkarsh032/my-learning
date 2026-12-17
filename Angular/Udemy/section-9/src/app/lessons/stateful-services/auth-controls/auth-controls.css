@@ -1,0 +1,11 @@
+.card {
+  padding: 14px 16px;
+  background: #0f0f12;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.label {
+  font-size: 12px;
+  color: var(--text-muted);
+}

@@ -1,0 +1,23 @@
+<!-- Lecture 52 -->
+<section class="panel">
+  <h2 class="panel-header">A stateless service</h2>
+
+  <div class="panel-body">
+    <div class="demo">
+      <!-- status(): loading, resolved, reloading or error -->
+      <p class="label">{{ course.status() }}</p>
+      @if (course.error(); as err) {
+        <p class="title error">{{ err.message }}</p>
+      } @else if (course.hasValue()) {
+        <p class="title">{{ course.value().title }}</p>
+      } @else {
+        <p class="title muted">Loading...</p>
+      }
+    </div>
+
+    <div class="btn-row">
+      <input #title class="input wide" type="text" placeholder="New title" />
+      <button type="button" class="btn btn-primary" (click)="save(title.value)">Save</button>
+    </div>
+  </div>
+</section>
